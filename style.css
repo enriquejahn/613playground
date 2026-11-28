@@ -508,6 +508,14 @@ tbody tr:hover { background: var(--bg-3); }
 .bk-team .bk-score { margin-left:auto; font-weight:800; color:var(--muted); }
 .bk-team.win { background:rgba(245,179,1,.10); color:#fff; }
 .bk-team.win .bk-score { color:var(--accent-2); }
+/* playoff feature panel (scores page) */
+.playoffs { background:linear-gradient(180deg, rgba(230,165,30,.07), transparent 55%), var(--bg-2);
+  border:1px solid var(--line); border-radius:20px; padding:clamp(18px,3vw,28px); box-shadow:var(--shadow); }
+.playoffs .bracket { margin:0 auto; }
+.playoffs .bk-round { color:var(--accent-2); font-weight:800; }
+.playoffs .bk-match { box-shadow:0 10px 26px rgba(0,0,0,.4); transition:transform .18s, border-color .18s; }
+.playoffs .bk-match:hover { transform:translateY(-3px); }
+.bracket-note { color:var(--muted); font-size:.82rem; margin-top:16px; }
 
 /* home champions feature */
 .home-champ { padding-top: 30px; }
