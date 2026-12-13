@@ -486,6 +486,21 @@ tbody tr:hover { background: var(--bg-3); }
 .s3-banner p { color:rgba(11,11,13,.82); margin:0; max-width:540px; font-weight:500; }
 .s3-btn { background:#0b0b0d !important; color:#fff !important; white-space:nowrap; border:none; }
 .s3-btn:hover { transform:translateY(-2px); filter:brightness(1.15); }
+
+/* season champion banner */
+.champ-banner { display:flex; align-items:center; gap:24px; flex-wrap:wrap;
+  background:linear-gradient(120deg, var(--accent), var(--accent-2)); border-radius:22px;
+  padding:26px 32px; box-shadow:var(--shadow); position:relative; overflow:hidden; }
+.champ-banner::after { content:"🏆"; position:absolute; right:14px; top:50%; transform:translateY(-50%);
+  font-size:9rem; opacity:.12; pointer-events:none; }
+.champ-banner .cb-trophy { font-size:3.2rem; line-height:1; position:relative; z-index:1; }
+.champ-banner .cb-body { flex:1 1 360px; position:relative; z-index:1; }
+.champ-banner .cb-eyebrow { color:#0b0b0d; font-weight:800; letter-spacing:2px; text-transform:uppercase; font-size:.72rem; }
+.champ-banner h2 { color:#0b0b0d; font-size:2.1rem; margin:6px 0 8px; display:flex; align-items:center; gap:12px; }
+.champ-banner h2 img { width:42px; height:42px; object-fit:contain; }
+.champ-banner p { color:rgba(11,11,13,.82); margin:0; font-weight:500; max-width:620px; }
+.champ-banner .s3-btn { white-space:nowrap; position:relative; z-index:1; }
+@media (max-width:640px){ .champ-banner h2 { font-size:1.7rem; } .champ-banner .cb-trophy { display:none; } }
 @media (max-width:640px){ .s3-banner { padding:24px 22px; } .s3-banner h2 { font-size:1.6rem; } }
 
 /* playoff bracket */
